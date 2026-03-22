@@ -1,6 +1,6 @@
 @echo off
 color 1F
-title Beatra - Bot Launcher
+title 1743 - Bot Launcher
 cd /d "%~dp0"
 
 echo.

@@ -1,6 +1,6 @@
 @echo off
 color 0A
-title Beatra - Setup
+title 1743 - Setup
 cd /d "%~dp0"
 
 echo.
