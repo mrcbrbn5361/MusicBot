@@ -1,6 +1,6 @@
 @echo off
 color 1F
-title Beatra - Sharding Mode
+title 1743 - Sharding Mode
 cd /d "%~dp0"
 
 echo.

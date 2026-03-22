@@ -361,7 +361,7 @@ class MusicEmbedManager {
             endEmbed = new EmbedBuilder()
                 .setTitle(`🎵 ${title}`)
                 .setDescription(description)
-                .setColor('#FF6B6B')
+                .setColor('#FF0000')
                 .setTimestamp();
         } catch (error) {
             console.error('Error preparing playback end embed:', error);
@@ -370,7 +370,7 @@ class MusicEmbedManager {
         if (!endEmbed) {
             endEmbed = new EmbedBuilder()
                 .setDescription('🎵 Playback ended')
-                .setColor('#FF6B6B')
+                .setColor('#FF0000')
                 .setTimestamp();
         }
 
