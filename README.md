@@ -19,6 +19,7 @@
 - **Geniş Platform Desteği** – YouTube, Spotify, SoundCloud ve direkt link desteği sunar.
 - **Otomatik Oynatma (Autoplay)** – Kuyruk bittiğinde seçtiğiniz türe göre müzik çalmaya devam eder.
 - **Tamamen Türkçe ve 20+ Dil Desteği** – Sunucunuzun diline göre otomatik uyum sağlar.
+- **Vercel Desteği** – Botun tanıtım sayfasını kolayca Vercel üzerinde barındırabilirsiniz.
 
 ---
 
@@ -50,7 +51,13 @@ Botun çalışması için bilgisayarınızda (veya sunucunuzda) şunların kurul
 - `SPOTIFY_CLIENT_ID` ve `SPOTIFY_CLIENT_SECRET`: Spotify şarkılarını oynatabilmek için [Spotify Developer](https://developer.spotify.com/dashboard/) üzerinden uygulama oluşturup bu kodları almalısınız. (Zorunlu değildir ama önerilir).
 - `EMBED_COLOR`: Botun mesaj renklerini belirler. Varsayılan olarak kırmızı (`#FF0000`) ayarlanmıştır.
 
-### 5. Adım: Botu Çalıştırın
+### 5. Adım: Tanıtım Sayfasını Vercel'e Yükleme (Opsiyonel)
+Botun web sitesini ücretsiz olarak Vercel'e yüklemek için:
+1.  Bir [Vercel](https://vercel.com/) hesabı oluşturun.
+2.  GitHub üzerinden bu repoyu içe aktarın (Import).
+3.  Vercel, `vercel.json` dosyasını otomatik tanıyacak ve web sitenizi (`public/index.html`) yayına alacaktır.
+
+### 6. Adım: Botu Çalıştırın
 Her şey hazır! Şimdi botu başlatma zamanı:
 
 1.  **Windows Kullanıyorsanız:** Klasördeki `setup.bat` dosyasına çift tıklayın. Bu, gerekli kütüphaneleri yükleyecektir. İşlem bitince `start.bat` dosyasına tıklayarak botu açın.
@@ -95,6 +102,7 @@ Botun bulunduğu kanalda "Bağlan" ve "Konuş" yetkilerine sahip olduğunu kontr
 - `events/`: Buton tıklamaları ve diğer etkileşimler.
 - `src/`: Botun ana beyin takımı (Müzik motoru).
 - `languages/`: Dil dosyaları.
+- `public/`: Vercel için web sitesi dosyaları.
 - `config.js`: Genel ayarlar.
 
 ---
